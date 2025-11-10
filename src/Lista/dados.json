@@ -1,0 +1,54 @@
+{
+  "imagens": [
+    {
+      "titulo": "Paisagem Natural",
+      "arquivo": "Paisagem-Natural.jpg",
+      "legenda": "Uma bela vista da natureza."
+    },
+    {
+      "titulo": "Cachoeira",
+      "arquivo": "Cachoeira.jpg",
+      "legenda": "Água caindo com força entre as pedras."
+    },
+    {
+      "titulo": "Cidade Moderna",
+      "arquivo": "Cidade-Moderna.jpg",
+      "legenda": "Arranha-céus e arquitetura contemporânea."
+    },
+    {
+      "titulo": "Cidade Antiga",
+      "arquivo": "Cidade-Antiga.jpg",
+      "legenda": "Prédios históricos e ruas de paralelepípedo."
+    },
+    {
+      "titulo": "Carro Clássico",
+      "arquivo": "Carro-Classico.jpg",
+      "legenda": "Veículo antigo em perfeito estado."
+    },
+    {
+      "titulo": "Carro Esportivo",
+      "arquivo": "Carro-Esportivo.jpg",
+      "legenda": "Carro veloz de design moderno."
+    },
+    {
+      "titulo": "Montanha Nevada",
+      "arquivo": "Montanha-Nevada.jpg",
+      "legenda": "Picos cobertos de neve e céu azul."
+    },
+    {
+      "titulo": "Trilha Montanhosa",
+      "arquivo": "Trilha-Montanhosa.jpg",
+      "legenda": "Caminho sinuoso em meio às montanhas."
+    },
+    {
+      "titulo": "Arte Abstrata",
+      "arquivo": "Arte-Abstrata.jpg",
+      "legenda": "Quadro com cores e formas abstratas."
+    },
+    {
+      "titulo": "Paisagem Desértica",
+      "arquivo": "Paisagem-Desertica.jpg",
+      "legenda": "Areia e dunas em vasto deserto."
+    }
+  ]
+}
